@@ -1,0 +1,13 @@
+services:
+  ossim:
+    build: .
+    image: ossim-t3:latest
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - ossim-build:/workspace/build
+    command: bash
+    stdin_open: true
+    tty: true
+volumes:
+  ossim-build:

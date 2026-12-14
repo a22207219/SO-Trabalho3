@@ -1,0 +1,5 @@
+[/mnt/data/SO2026-T3/application.c:65] Application paralelo (PID 2279) sent RUN request for 800 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application paralelo (PID 2279) at time 22 ms
+
+Enqueued burst: pid=2279, time=800 ms, block=0 ms, nice=0, vpns=[1, 2, -3, 4]
+Application paralelo (PID 2279) finished at time 829 ms, Elapsed: 0.807 seconds, CPU: 0.800 seconds, BLOCKED: 0.000 seconds

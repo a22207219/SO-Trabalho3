@@ -1,0 +1,32 @@
+OSSIM: scheduler=FIFO eviction=FIFO cores=1 vpages=16 pframes=10 threshold=3
+[command_worker] started thread=140618597299904
+[main] ready: 3 worker threads; socket=/tmp/scheduler.sock
+[block_worker] started thread=140618588907200
+[core_worker] CORE=0 started thread=140618580514496
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=5
+[command_worker] t=30 PID=2258 READY CPU=800 ms
+[command_worker] t=30 PID=2259 READY CPU=800 ms
+[CORE 0] t=31 DISPATCH PID=2258 remaining=800 level=0 quantum=4294967295
+[VM FIFO] PID=2258 VPN=1 FAULT frame=0 source=new/zero
+[VM FIFO] PID=2258 VPN=2 FAULT frame=1 source=new/zero
+[VM FIFO] PID=2258 VPN=3 FAULT frame=2 source=new/zero
+[VM FIFO] PID=2258 VPN=4 FAULT frame=3 source=new/zero
+[CORE 0] t=839 DONE PID=2258 cpu=800
+[CORE 0] t=840 DISPATCH PID=2259 remaining=800 level=0 quantum=4294967295
+[VM FIFO] PID=2259 VPN=1 FAULT frame=4 source=new/zero
+[VM FIFO] PID=2259 VPN=2 FAULT frame=5 source=new/zero
+[VM FIFO] PID=2259 VPN=3 FAULT frame=6 source=new/zero
+[VM FIFO] PID=2259 VPN=4 FAULT frame=7 source=new/zero
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 2258 terminated: freed 4 pframes from RAM, 0 vpages from swap
+FIFO stats: accesses=8 faults=8 swap-in=0 swap-out=0 fault-rate=1.000
+[CORE 0] t=1648 DONE PID=2259 cpu=800
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=5)
+Process 2259 terminated: freed 4 pframes from RAM, 0 vpages from swap
+FIFO stats: accesses=8 faults=8 swap-in=0 swap-out=0 fault-rate=1.000
+[main] signal=15 shutdown
+[block_worker] stopped
+[core_worker] CORE=0 stopped
+[command_worker] stopped
+[main] Shutdown complete.

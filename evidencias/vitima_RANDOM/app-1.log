@@ -1,0 +1,9 @@
+[/mnt/data/SO2026-T3/application.c:65] Application memoria (PID 2240) sent RUN request for 50 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application memoria (PID 2240) at time 30 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application memoria (PID 2240) sent RUN request for 50 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application memoria (PID 2240) at time 91 ms
+
+Enqueued burst: pid=2240, time=50 ms, block=0 ms, nice=0, vpns=[1, -2, 3, 1, 4, 2, 5, 1]
+Enqueued burst: pid=2240, time=50 ms, block=0 ms, nice=0, vpns=[3, 4, 5, 2]
+Application memoria (PID 2240) finished at time 142 ms, Elapsed: 0.112 seconds, CPU: 0.100 seconds, BLOCKED: 0.000 seconds

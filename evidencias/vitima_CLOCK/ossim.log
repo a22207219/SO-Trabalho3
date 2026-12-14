@@ -1,0 +1,48 @@
+OSSIM: scheduler=FIFO eviction=CLOCK cores=1 vpages=16 pframes=3 threshold=1
+[command_worker] started thread=139900509161152
+[main] ready: 3 worker threads; socket=/tmp/scheduler.sock
+[block_worker] started thread=139900500768448
+[core_worker] CORE=0 started thread=139900492375744
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[command_worker] t=30 PID=2222 READY CPU=50 ms
+[CORE 0] t=30 DISPATCH PID=2222 remaining=50 level=0 quantum=4294967295
+[VM CLOCK] PID=2222 VPN=1 FAULT frame=0 source=new/zero
+[VM CLOCK] PID=2222 VPN=2 FAULT frame=1 source=new/zero
+[VM CLOCK] PID=2222 VPN=3 FAULT frame=2 source=new/zero
+[VM CLOCK] PID=2222 VPN=1 HIT frame=0
+[VM CLOCK] frame=0 second chance
+[VM CLOCK] frame=1 second chance
+[VM CLOCK] frame=2 second chance
+[VM CLOCK] EVICT PID=2222 VPN=1 frame=0 R=0 D=0
+[VM CLOCK] PID=2222 VPN=4 FAULT frame=0 source=new/zero
+[VM CLOCK] PID=2222 VPN=2 HIT frame=1
+[VM CLOCK] frame=1 second chance
+[VM CLOCK] EVICT PID=2222 VPN=3 frame=2 R=0 D=0
+[VM CLOCK] PID=2222 VPN=5 FAULT frame=2 source=new/zero
+[VM CLOCK] frame=0 second chance
+[VM CLOCK] frame=2 second chance
+[VM CLOCK] EVICT PID=2222 VPN=2 frame=1 R=0 D=1
+[VM CLOCK] PID=2222 VPN=1 FAULT frame=1 source=new/zero
+[CORE 0] t=81 DONE PID=2222 cpu=50
+[command_worker] t=91 PID=2222 READY CPU=50 ms
+[CORE 0] t=91 DISPATCH PID=2222 remaining=50 level=0 quantum=4294967295
+[VM CLOCK] EVICT PID=2222 VPN=4 frame=0 R=0 D=0
+[VM CLOCK] PID=2222 VPN=3 FAULT frame=0 source=new/zero
+[VM CLOCK] EVICT PID=2222 VPN=5 frame=2 R=0 D=0
+[VM CLOCK] PID=2222 VPN=4 FAULT frame=2 source=new/zero
+[VM CLOCK] frame=1 second chance
+[VM CLOCK] frame=0 second chance
+[VM CLOCK] frame=2 second chance
+[VM CLOCK] EVICT PID=2222 VPN=1 frame=1 R=0 D=0
+[VM CLOCK] PID=2222 VPN=5 FAULT frame=1 source=new/zero
+[VM CLOCK] EVICT PID=2222 VPN=3 frame=0 R=0 D=0
+[VM CLOCK] PID=2222 VPN=2 FAULT frame=0 source=swap
+[CORE 0] t=141 DONE PID=2222 cpu=50
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 2222 terminated: freed 3 pframes from RAM, 1 vpages from swap
+CLOCK stats: accesses=12 faults=10 swap-in=1 swap-out=1 fault-rate=0.833
+[main] signal=15 shutdown
+[core_worker] CORE=0 stopped
+[block_worker] stopped
+[command_worker] stopped
+[main] Shutdown complete.

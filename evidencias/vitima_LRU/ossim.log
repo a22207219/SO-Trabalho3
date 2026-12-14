@@ -1,0 +1,40 @@
+OSSIM: scheduler=FIFO eviction=LRU cores=1 vpages=16 pframes=3 threshold=1
+[block_worker] started thread=140262084605632
+[main] ready: 3 worker threads; socket=/tmp/scheduler.sock
+[core_worker] CORE=0 started thread=140262076212928
+[command_worker] started thread=140262092998336
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[command_worker] t=32 PID=2186 READY CPU=50 ms
+[CORE 0] t=32 DISPATCH PID=2186 remaining=50 level=0 quantum=4294967295
+[VM LRU] PID=2186 VPN=1 FAULT frame=0 source=new/zero
+[VM LRU] PID=2186 VPN=2 FAULT frame=1 source=new/zero
+[VM LRU] PID=2186 VPN=3 FAULT frame=2 source=new/zero
+[VM LRU] PID=2186 VPN=1 HIT frame=0
+[VM LRU] EVICT PID=2186 VPN=2 frame=1 R=1 D=1
+[VM LRU] PID=2186 VPN=4 FAULT frame=1 source=new/zero
+[VM LRU] EVICT PID=2186 VPN=3 frame=2 R=1 D=0
+[VM LRU] PID=2186 VPN=2 FAULT frame=2 source=swap
+[VM LRU] EVICT PID=2186 VPN=1 frame=0 R=1 D=0
+[VM LRU] PID=2186 VPN=5 FAULT frame=0 source=new/zero
+[VM LRU] EVICT PID=2186 VPN=4 frame=1 R=1 D=0
+[VM LRU] PID=2186 VPN=1 FAULT frame=1 source=new/zero
+[CORE 0] t=83 DONE PID=2186 cpu=50
+[command_worker] t=93 PID=2186 READY CPU=50 ms
+[CORE 0] t=93 DISPATCH PID=2186 remaining=50 level=0 quantum=4294967295
+[VM LRU] EVICT PID=2186 VPN=2 frame=2 R=1 D=0
+[VM LRU] PID=2186 VPN=3 FAULT frame=2 source=new/zero
+[VM LRU] EVICT PID=2186 VPN=5 frame=0 R=1 D=0
+[VM LRU] PID=2186 VPN=4 FAULT frame=0 source=new/zero
+[VM LRU] EVICT PID=2186 VPN=1 frame=1 R=1 D=0
+[VM LRU] PID=2186 VPN=5 FAULT frame=1 source=new/zero
+[VM LRU] EVICT PID=2186 VPN=3 frame=2 R=1 D=0
+[VM LRU] PID=2186 VPN=2 FAULT frame=2 source=swap
+[CORE 0] t=144 DONE PID=2186 cpu=50
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 2186 terminated: freed 3 pframes from RAM, 1 vpages from swap
+LRU stats: accesses=12 faults=11 swap-in=2 swap-out=1 fault-rate=0.917
+[main] signal=15 shutdown
+[block_worker] stopped
+[core_worker] CORE=0 stopped
+[command_worker] stopped
+[main] Shutdown complete.

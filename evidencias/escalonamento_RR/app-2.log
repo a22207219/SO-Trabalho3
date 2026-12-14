@@ -1,0 +1,19 @@
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2102) sent RUN request for 120 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2102) at time 31 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2102) sent BLOCK request for 150 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2102) at time 665 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2102) sent RUN request for 120 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2102) at time 820 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2102) sent BLOCK request for 150 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2102) at time 1307 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2102) sent RUN request for 120 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2102) at time 1466 ms
+
+Enqueued burst: pid=2102, time=120 ms, block=150 ms, nice=0, vpns=[1, -2, 3]
+Enqueued burst: pid=2102, time=120 ms, block=150 ms, nice=0, vpns=[1, 4, 5]
+Enqueued burst: pid=2102, time=120 ms, block=0 ms, nice=0, vpns=[2, 6, 1]
+Application interativo (PID 2102) finished at time 1739 ms, Elapsed: 1.708 seconds, CPU: 0.360 seconds, BLOCKED: 0.300 seconds

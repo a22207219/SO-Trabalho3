@@ -1,0 +1,72 @@
+OSSIM: scheduler=RR eviction=RANDOM cores=2 vpages=16 pframes=3 threshold=1
+[command_worker] started thread=140252171970240
+[block_worker] started thread=140252163577536
+[core_worker] CORE=0 started thread=140252155184832
+[main] ready: 4 worker threads; socket=/tmp/scheduler.sock
+[core_worker] CORE=1 started thread=140252146792128
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=5
+[command_worker] t=30 PID=1794 READY CPU=80 ms
+[command_worker] t=30 PID=1795 READY CPU=80 ms
+[CORE 1] t=31 DISPATCH PID=1794 remaining=80 level=0 quantum=500
+[VM RANDOM] PID=1794 VPN=1 FAULT frame=0 source=new/zero
+[VM RANDOM] PID=1794 VPN=2 FAULT frame=1 source=new/zero
+[VM RANDOM] PID=1794 VPN=3 FAULT frame=2 source=new/zero
+[VM RANDOM] PID=1794 VPN=1 HIT frame=0
+[VM RANDOM] EVICT PID=1794 VPN=2 frame=1 R=1 D=1
+[VM RANDOM] PID=1794 VPN=4 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=1794 VPN=3 frame=2 R=1 D=0
+[VM RANDOM] PID=1794 VPN=2 FAULT frame=2 source=swap
+[VM RANDOM] EVICT PID=1794 VPN=1 frame=0 R=1 D=0
+[VM RANDOM] PID=1794 VPN=5 FAULT frame=0 source=new/zero
+[CORE 0] t=31 DISPATCH PID=1795 remaining=80 level=0 quantum=500
+[VM RANDOM] EVICT PID=1794 VPN=4 frame=1 R=1 D=0
+[VM RANDOM] PID=1795 VPN=1 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=1795 VPN=1 frame=1 R=1 D=0
+[VM RANDOM] PID=1795 VPN=2 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=1795 VPN=2 frame=1 R=1 D=1
+[VM RANDOM] PID=1795 VPN=3 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=1794 VPN=5 frame=0 R=1 D=0
+[VM RANDOM] PID=1795 VPN=1 FAULT frame=0 source=new/zero
+[VM RANDOM] EVICT PID=1795 VPN=1 frame=0 R=1 D=0
+[VM RANDOM] PID=1795 VPN=4 FAULT frame=0 source=new/zero
+[VM RANDOM] EVICT PID=1795 VPN=4 frame=0 R=1 D=0
+[VM RANDOM] PID=1795 VPN=2 FAULT frame=0 source=swap
+[VM RANDOM] EVICT PID=1794 VPN=2 frame=2 R=1 D=0
+[VM RANDOM] PID=1795 VPN=5 FAULT frame=2 source=new/zero
+[CORE 1] t=112 DONE PID=1794 cpu=80
+[CORE 0] t=113 DONE PID=1795 cpu=80
+[command_worker] t=122 PID=1794 BLOCK 30 ms
+[command_worker] t=122 PID=1795 BLOCK 30 ms
+[block_worker] t=152 PID=1794 BLOCK_DONE
+[block_worker] t=152 PID=1795 BLOCK_DONE
+[command_worker] t=162 PID=1794 READY CPU=30 ms
+[command_worker] t=162 PID=1795 READY CPU=30 ms
+[CORE 1] t=162 DISPATCH PID=1794 remaining=30 level=0 quantum=500
+[VM RANDOM] EVICT PID=1795 VPN=3 frame=1 R=1 D=0
+[CORE 0] t=163 DISPATCH PID=1795 remaining=30 level=0 quantum=500
+[VM RANDOM] PID=1794 VPN=1 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=1795 VPN=2 frame=0 R=1 D=0
+[VM RANDOM] PID=1794 VPN=3 FAULT frame=0 source=new/zero
+[VM RANDOM] EVICT PID=1794 VPN=1 frame=1 R=1 D=0
+[VM RANDOM] PID=1794 VPN=2 FAULT frame=1 source=swap
+[VM RANDOM] EVICT PID=1794 VPN=3 frame=0 R=1 D=0
+[VM RANDOM] PID=1795 VPN=1 FAULT frame=0 source=new/zero
+[VM RANDOM] EVICT PID=1794 VPN=2 frame=1 R=1 D=0
+[VM RANDOM] PID=1795 VPN=3 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=1795 VPN=1 frame=0 R=1 D=0
+[VM RANDOM] PID=1795 VPN=2 FAULT frame=0 source=swap
+[CORE 1] t=193 DONE PID=1794 cpu=30
+[CORE 0] t=193 DONE PID=1795 cpu=30
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 1794 terminated: freed 0 pframes from RAM, 1 vpages from swap
+RANDOM stats: accesses=20 faults=19 swap-in=4 swap-out=2 fault-rate=0.950
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=5)
+Process 1795 terminated: freed 3 pframes from RAM, 1 vpages from swap
+RANDOM stats: accesses=20 faults=19 swap-in=4 swap-out=2 fault-rate=0.950
+[main] signal=15 shutdown
+[core_worker] CORE=0 stopped
+[block_worker] stopped
+[core_worker] CORE=1 stopped
+[command_worker] stopped
+[main] Shutdown complete.

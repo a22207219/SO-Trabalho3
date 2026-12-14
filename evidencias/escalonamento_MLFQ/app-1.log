@@ -1,0 +1,12 @@
+[/mnt/data/SO2026-T3/application.c:65] Application cpu_longo (PID 2146) sent RUN request for 1300 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application cpu_longo (PID 2146) at time 30 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application cpu_longo (PID 2146) sent BLOCK request for 100 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application cpu_longo (PID 2146) at time 1722 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application cpu_longo (PID 2146) sent RUN request for 300 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application cpu_longo (PID 2146) at time 1833 ms
+
+Enqueued burst: pid=2146, time=1300 ms, block=100 ms, nice=0, vpns=[1, -2, 3, 1, 4, 5]
+Enqueued burst: pid=2146, time=300 ms, block=0 ms, nice=0, vpns=[2, 6, 1]
+Application cpu_longo (PID 2146) finished at time 2153 ms, Elapsed: 2.123 seconds, CPU: 1.600 seconds, BLOCKED: 0.100 seconds

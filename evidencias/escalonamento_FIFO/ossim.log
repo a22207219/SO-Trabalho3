@@ -1,0 +1,71 @@
+OSSIM: scheduler=FIFO eviction=FIFO cores=1 vpages=16 pframes=3 threshold=1
+[main] ready: 3 worker threads; socket=/tmp/scheduler.sock
+[block_worker] started thread=140168042358464
+[core_worker] CORE=0 started thread=140168033965760
+[command_worker] started thread=140168050751168
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=5
+[command_worker] t=30 PID=2059 READY CPU=120 ms
+[command_worker] t=30 PID=2058 READY CPU=1300 ms
+[CORE 0] t=30 DISPATCH PID=2059 remaining=120 level=0 quantum=4294967295
+[VM FIFO] PID=2059 VPN=1 FAULT frame=0 source=new/zero
+[VM FIFO] PID=2059 VPN=2 FAULT frame=1 source=new/zero
+[VM FIFO] PID=2059 VPN=3 FAULT frame=2 source=new/zero
+[CORE 0] t=151 DONE PID=2059 cpu=120
+[CORE 0] t=151 DISPATCH PID=2058 remaining=1300 level=0 quantum=4294967295
+[VM FIFO] EVICT PID=2059 VPN=1 frame=0 R=1 D=0
+[VM FIFO] PID=2058 VPN=1 FAULT frame=0 source=new/zero
+[VM FIFO] EVICT PID=2059 VPN=2 frame=1 R=1 D=1
+[VM FIFO] PID=2058 VPN=2 FAULT frame=1 source=new/zero
+[VM FIFO] EVICT PID=2059 VPN=3 frame=2 R=1 D=0
+[VM FIFO] PID=2058 VPN=3 FAULT frame=2 source=new/zero
+[VM FIFO] PID=2058 VPN=1 HIT frame=0
+[VM FIFO] EVICT PID=2058 VPN=1 frame=0 R=1 D=0
+[VM FIFO] PID=2058 VPN=4 FAULT frame=0 source=new/zero
+[VM FIFO] EVICT PID=2058 VPN=2 frame=1 R=1 D=1
+[VM FIFO] PID=2058 VPN=5 FAULT frame=1 source=new/zero
+[command_worker] t=152 PID=2059 BLOCK 150 ms
+[block_worker] t=303 PID=2059 BLOCK_DONE
+[command_worker] t=313 PID=2059 READY CPU=120 ms
+[CORE 0] t=1485 DONE PID=2058 cpu=1300
+[CORE 0] t=1485 DISPATCH PID=2059 remaining=120 level=0 quantum=4294967295
+[VM FIFO] EVICT PID=2058 VPN=3 frame=2 R=1 D=0
+[VM FIFO] PID=2059 VPN=1 FAULT frame=2 source=new/zero
+[VM FIFO] EVICT PID=2058 VPN=4 frame=0 R=1 D=0
+[VM FIFO] PID=2059 VPN=4 FAULT frame=0 source=new/zero
+[VM FIFO] EVICT PID=2058 VPN=5 frame=1 R=1 D=0
+[VM FIFO] PID=2059 VPN=5 FAULT frame=1 source=new/zero
+[command_worker] t=1495 PID=2058 BLOCK 100 ms
+[block_worker] t=1597 PID=2058 BLOCK_DONE
+[CORE 0] t=1607 DONE PID=2059 cpu=120
+[command_worker] t=1607 PID=2058 READY CPU=300 ms
+[command_worker] t=1607 PID=2059 BLOCK 150 ms
+[CORE 0] t=1607 DISPATCH PID=2058 remaining=300 level=0 quantum=4294967295
+[VM FIFO] EVICT PID=2059 VPN=1 frame=2 R=1 D=0
+[VM FIFO] PID=2058 VPN=2 FAULT frame=2 source=swap
+[VM FIFO] EVICT PID=2059 VPN=4 frame=0 R=1 D=0
+[VM FIFO] PID=2058 VPN=6 FAULT frame=0 source=new/zero
+[VM FIFO] EVICT PID=2059 VPN=5 frame=1 R=1 D=0
+[VM FIFO] PID=2058 VPN=1 FAULT frame=1 source=new/zero
+[block_worker] t=1761 PID=2059 BLOCK_DONE
+[command_worker] t=1768 PID=2059 READY CPU=120 ms
+[CORE 0] t=1910 DONE PID=2058 cpu=300
+[CORE 0] t=1910 DISPATCH PID=2059 remaining=120 level=0 quantum=4294967295
+[VM FIFO] EVICT PID=2058 VPN=2 frame=2 R=1 D=0
+[VM FIFO] PID=2059 VPN=2 FAULT frame=2 source=swap
+[VM FIFO] EVICT PID=2058 VPN=6 frame=0 R=1 D=0
+[VM FIFO] PID=2059 VPN=6 FAULT frame=0 source=new/zero
+[VM FIFO] EVICT PID=2058 VPN=1 frame=1 R=1 D=0
+[VM FIFO] PID=2059 VPN=1 FAULT frame=1 source=new/zero
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=5)
+Process 2058 terminated: freed 0 pframes from RAM, 1 vpages from swap
+FIFO stats: accesses=18 faults=17 swap-in=2 swap-out=2 fault-rate=0.944
+[CORE 0] t=2032 DONE PID=2059 cpu=120
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 2059 terminated: freed 3 pframes from RAM, 1 vpages from swap
+FIFO stats: accesses=18 faults=17 swap-in=2 swap-out=2 fault-rate=0.944
+[main] signal=15 shutdown
+[core_worker] CORE=0 stopped
+[block_worker] stopped
+[command_worker] stopped
+[main] Shutdown complete.

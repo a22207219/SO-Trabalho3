@@ -1,0 +1,36 @@
+OSSIM: scheduler=FIFO eviction=NRU cores=1 vpages=16 pframes=3 threshold=1
+[command_worker] started thread=139659388819136
+[block_worker] started thread=139659380426432
+[core_worker] CORE=0 started thread=139659372033728
+[main] ready: 3 worker threads; socket=/tmp/scheduler.sock
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[command_worker] t=31 PID=2204 READY CPU=50 ms
+[CORE 0] t=31 DISPATCH PID=2204 remaining=50 level=0 quantum=4294967295
+[VM NRU] PID=2204 VPN=1 FAULT frame=0 source=new/zero
+[VM NRU] PID=2204 VPN=2 FAULT frame=1 source=new/zero
+[VM NRU] PID=2204 VPN=3 FAULT frame=2 source=new/zero
+[CORE 0] t=81 DONE PID=2204 cpu=50
+[command_worker] t=91 PID=2204 BLOCK 1100 ms
+[block_worker] t=1194 PID=2204 BLOCK_DONE
+[command_worker] t=1203 PID=2204 READY CPU=50 ms
+[CORE 0] t=1203 DISPATCH PID=2204 remaining=50 level=0 quantum=4294967295
+[VM NRU] t=1203 reset referenced bits
+[VM NRU] victim class=0
+[VM NRU] EVICT PID=2204 VPN=2 frame=1 R=0 D=0
+[VM NRU] PID=2204 VPN=4 FAULT frame=1 source=new/zero
+[VM NRU] PID=2204 VPN=1 HIT frame=0
+[VM NRU] victim class=1
+[VM NRU] EVICT PID=2204 VPN=3 frame=2 R=0 D=1
+[VM NRU] PID=2204 VPN=5 FAULT frame=2 source=new/zero
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=2204 VPN=4 frame=1 R=1 D=0
+[VM NRU] PID=2204 VPN=3 FAULT frame=1 source=swap
+[CORE 0] t=1254 DONE PID=2204 cpu=50
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 2204 terminated: freed 3 pframes from RAM, 1 vpages from swap
+NRU stats: accesses=7 faults=6 swap-in=1 swap-out=1 fault-rate=0.857
+[main] signal=15 shutdown
+[block_worker] stopped
+[core_worker] CORE=0 stopped
+[command_worker] stopped
+[main] Shutdown complete.

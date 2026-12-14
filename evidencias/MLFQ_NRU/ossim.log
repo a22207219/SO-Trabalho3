@@ -1,0 +1,80 @@
+OSSIM: scheduler=MLFQ eviction=NRU cores=2 vpages=16 pframes=3 threshold=1
+[main] ready: 4 worker threads; socket=/tmp/scheduler.sock
+[command_worker] started thread=139662132328128
+[core_worker] CORE=0 started thread=139662115542720
+[core_worker] CORE=1 started thread=139662107150016
+[block_worker] started thread=139662123935424
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=5
+[command_worker] t=32 PID=1998 READY CPU=80 ms
+[command_worker] t=32 PID=1999 READY CPU=80 ms
+[CORE 0] t=32 DISPATCH PID=1998 remaining=80 level=0 quantum=250
+[CORE 1] t=32 DISPATCH PID=1999 remaining=80 level=0 quantum=250
+[VM NRU] PID=1999 VPN=1 FAULT frame=0 source=new/zero
+[VM NRU] PID=1999 VPN=2 FAULT frame=1 source=new/zero
+[VM NRU] PID=1999 VPN=3 FAULT frame=2 source=new/zero
+[VM NRU] PID=1999 VPN=1 HIT frame=0
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1999 VPN=1 frame=0 R=1 D=0
+[VM NRU] PID=1999 VPN=4 FAULT frame=0 source=new/zero
+[VM NRU] PID=1999 VPN=2 HIT frame=1
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1999 VPN=3 frame=2 R=1 D=0
+[VM NRU] PID=1999 VPN=5 FAULT frame=2 source=new/zero
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1999 VPN=4 frame=0 R=1 D=0
+[VM NRU] PID=1998 VPN=1 FAULT frame=0 source=new/zero
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1999 VPN=5 frame=2 R=1 D=0
+[VM NRU] PID=1998 VPN=2 FAULT frame=2 source=new/zero
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1998 VPN=1 frame=0 R=1 D=0
+[VM NRU] PID=1998 VPN=3 FAULT frame=0 source=new/zero
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1998 VPN=3 frame=0 R=1 D=0
+[VM NRU] PID=1998 VPN=1 FAULT frame=0 source=new/zero
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1998 VPN=1 frame=0 R=1 D=0
+[VM NRU] PID=1998 VPN=4 FAULT frame=0 source=new/zero
+[VM NRU] PID=1998 VPN=2 HIT frame=2
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1998 VPN=4 frame=0 R=1 D=0
+[VM NRU] PID=1998 VPN=5 FAULT frame=0 source=new/zero
+[CORE 0] t=118 DONE PID=1998 cpu=80
+[CORE 1] t=118 DONE PID=1999 cpu=80
+[command_worker] t=128 PID=1998 BLOCK 30 ms
+[command_worker] t=128 PID=1999 BLOCK 30 ms
+[block_worker] t=158 PID=1998 BLOCK_DONE
+[block_worker] t=158 PID=1999 BLOCK_DONE
+[command_worker] t=158 PID=1998 READY CPU=30 ms
+[command_worker] t=158 PID=1999 READY CPU=30 ms
+[CORE 1] t=158 DISPATCH PID=1998 remaining=30 level=0 quantum=250
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1998 VPN=5 frame=0 R=1 D=0
+[VM NRU] PID=1998 VPN=1 FAULT frame=0 source=new/zero
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1998 VPN=1 frame=0 R=1 D=0
+[VM NRU] PID=1998 VPN=3 FAULT frame=0 source=new/zero
+[VM NRU] PID=1998 VPN=2 HIT frame=2
+[CORE 0] t=158 DISPATCH PID=1999 remaining=30 level=0 quantum=250
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1998 VPN=3 frame=0 R=1 D=0
+[VM NRU] PID=1999 VPN=1 FAULT frame=0 source=new/zero
+[VM NRU] victim class=2
+[VM NRU] EVICT PID=1999 VPN=1 frame=0 R=1 D=0
+[VM NRU] PID=1999 VPN=3 FAULT frame=0 source=new/zero
+[VM NRU] PID=1999 VPN=2 HIT frame=1
+[CORE 1] t=189 DONE PID=1998 cpu=30
+[CORE 0] t=189 DONE PID=1999 cpu=30
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 1998 terminated: freed 1 pframes from RAM, 0 vpages from swap
+NRU stats: accesses=20 faults=15 swap-in=0 swap-out=0 fault-rate=0.750
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=5)
+Process 1999 terminated: freed 2 pframes from RAM, 0 vpages from swap
+NRU stats: accesses=20 faults=15 swap-in=0 swap-out=0 fault-rate=0.750
+[main] signal=15 shutdown
+[core_worker] CORE=1 stopped
+[core_worker] CORE=0 stopped
+[block_worker] stopped
+[command_worker] stopped
+[main] Shutdown complete.

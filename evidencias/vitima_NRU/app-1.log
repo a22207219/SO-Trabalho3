@@ -1,0 +1,12 @@
+[/mnt/data/SO2026-T3/application.c:65] Application nru (PID 2204) sent RUN request for 50 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application nru (PID 2204) at time 31 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application nru (PID 2204) sent BLOCK request for 1100 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application nru (PID 2204) at time 91 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application nru (PID 2204) sent RUN request for 50 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application nru (PID 2204) at time 1203 ms
+
+Enqueued burst: pid=2204, time=50 ms, block=1100 ms, nice=0, vpns=[-1, 2, -3]
+Enqueued burst: pid=2204, time=50 ms, block=0 ms, nice=0, vpns=[4, 1, 5, 3]
+Application nru (PID 2204) finished at time 1254 ms, Elapsed: 1.223 seconds, CPU: 0.100 seconds, BLOCKED: 1.100 seconds

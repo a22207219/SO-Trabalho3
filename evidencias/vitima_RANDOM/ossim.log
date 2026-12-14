@@ -1,0 +1,39 @@
+OSSIM: scheduler=FIFO eviction=RANDOM cores=1 vpages=16 pframes=3 threshold=1
+[command_worker] started thread=140478143551168
+[main] ready: 3 worker threads; socket=/tmp/scheduler.sock
+[block_worker] started thread=140478135158464
+[core_worker] CORE=0 started thread=140478126765760
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[command_worker] t=30 PID=2240 READY CPU=50 ms
+[CORE 0] t=31 DISPATCH PID=2240 remaining=50 level=0 quantum=4294967295
+[VM RANDOM] PID=2240 VPN=1 FAULT frame=0 source=new/zero
+[VM RANDOM] PID=2240 VPN=2 FAULT frame=1 source=new/zero
+[VM RANDOM] PID=2240 VPN=3 FAULT frame=2 source=new/zero
+[VM RANDOM] PID=2240 VPN=1 HIT frame=0
+[VM RANDOM] EVICT PID=2240 VPN=2 frame=1 R=1 D=1
+[VM RANDOM] PID=2240 VPN=4 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=2240 VPN=1 frame=0 R=1 D=0
+[VM RANDOM] PID=2240 VPN=2 FAULT frame=0 source=swap
+[VM RANDOM] EVICT PID=2240 VPN=4 frame=1 R=1 D=0
+[VM RANDOM] PID=2240 VPN=5 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=2240 VPN=2 frame=0 R=1 D=0
+[VM RANDOM] PID=2240 VPN=1 FAULT frame=0 source=new/zero
+[CORE 0] t=81 DONE PID=2240 cpu=50
+[command_worker] t=91 PID=2240 READY CPU=50 ms
+[CORE 0] t=91 DISPATCH PID=2240 remaining=50 level=0 quantum=4294967295
+[VM RANDOM] PID=2240 VPN=3 HIT frame=2
+[VM RANDOM] EVICT PID=2240 VPN=5 frame=1 R=1 D=0
+[VM RANDOM] PID=2240 VPN=4 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=2240 VPN=4 frame=1 R=1 D=0
+[VM RANDOM] PID=2240 VPN=5 FAULT frame=1 source=new/zero
+[VM RANDOM] EVICT PID=2240 VPN=5 frame=1 R=1 D=0
+[VM RANDOM] PID=2240 VPN=2 FAULT frame=1 source=swap
+[CORE 0] t=142 DONE PID=2240 cpu=50
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 2240 terminated: freed 3 pframes from RAM, 1 vpages from swap
+RANDOM stats: accesses=12 faults=10 swap-in=2 swap-out=1 fault-rate=0.833
+[main] signal=15 shutdown
+[block_worker] stopped
+[core_worker] CORE=0 stopped
+[command_worker] stopped
+[main] Shutdown complete.

@@ -1,0 +1,19 @@
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2059) sent RUN request for 120 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2059) at time 30 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2059) sent BLOCK request for 150 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2059) at time 152 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2059) sent RUN request for 120 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2059) at time 313 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2059) sent BLOCK request for 150 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2059) at time 1607 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application interativo (PID 2059) sent RUN request for 120 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application interativo (PID 2059) at time 1768 ms
+
+Enqueued burst: pid=2059, time=120 ms, block=150 ms, nice=0, vpns=[1, -2, 3]
+Enqueued burst: pid=2059, time=120 ms, block=150 ms, nice=0, vpns=[1, 4, 5]
+Enqueued burst: pid=2059, time=120 ms, block=0 ms, nice=0, vpns=[2, 6, 1]
+Application interativo (PID 2059) finished at time 2032 ms, Elapsed: 2.002 seconds, CPU: 0.360 seconds, BLOCKED: 0.300 seconds

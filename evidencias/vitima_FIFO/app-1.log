@@ -1,0 +1,9 @@
+[/mnt/data/SO2026-T3/application.c:65] Application memoria (PID 2168) sent RUN request for 50 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application memoria (PID 2168) at time 31 ms
+
+[/mnt/data/SO2026-T3/application.c:65] Application memoria (PID 2168) sent RUN request for 50 ms
+[/mnt/data/SO2026-T3/application.c:79] Received ACK from scheduler for application memoria (PID 2168) at time 159 ms
+
+Enqueued burst: pid=2168, time=50 ms, block=0 ms, nice=0, vpns=[1, -2, 3, 1, 4, 2, 5, 1]
+Enqueued burst: pid=2168, time=50 ms, block=0 ms, nice=0, vpns=[3, 4, 5, 2]
+Application memoria (PID 2168) finished at time 210 ms, Elapsed: 0.179 seconds, CPU: 0.100 seconds, BLOCKED: 0.000 seconds

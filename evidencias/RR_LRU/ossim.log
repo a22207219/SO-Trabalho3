@@ -1,0 +1,71 @@
+OSSIM: scheduler=RR eviction=LRU cores=2 vpages=16 pframes=3 threshold=1
+[command_worker] started thread=140197851952832
+[main] ready: 4 worker threads; socket=/tmp/scheduler.sock
+[block_worker] started thread=140197843560128
+[core_worker] CORE=0 started thread=140197835167424
+[core_worker] CORE=1 started thread=140197826774720
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=5
+[command_worker] t=31 PID=1824 READY CPU=80 ms
+[command_worker] t=31 PID=1825 READY CPU=80 ms
+[CORE 1] t=31 DISPATCH PID=1824 remaining=80 level=0 quantum=500
+[VM LRU] PID=1824 VPN=1 FAULT frame=0 source=new/zero
+[VM LRU] PID=1824 VPN=2 FAULT frame=1 source=new/zero
+[VM LRU] PID=1824 VPN=3 FAULT frame=2 source=new/zero
+[VM LRU] PID=1824 VPN=1 HIT frame=0
+[VM LRU] EVICT PID=1824 VPN=2 frame=1 R=1 D=1
+[VM LRU] PID=1824 VPN=4 FAULT frame=1 source=new/zero
+[VM LRU] EVICT PID=1824 VPN=3 frame=2 R=1 D=0
+[VM LRU] PID=1824 VPN=2 FAULT frame=2 source=swap
+[VM LRU] EVICT PID=1824 VPN=1 frame=0 R=1 D=0
+[VM LRU] PID=1824 VPN=5 FAULT frame=0 source=new/zero
+[CORE 0] t=31 DISPATCH PID=1825 remaining=80 level=0 quantum=500
+[VM LRU] EVICT PID=1824 VPN=4 frame=1 R=1 D=0
+[VM LRU] PID=1825 VPN=1 FAULT frame=1 source=new/zero
+[VM LRU] EVICT PID=1824 VPN=2 frame=2 R=1 D=0
+[VM LRU] PID=1825 VPN=2 FAULT frame=2 source=new/zero
+[VM LRU] EVICT PID=1824 VPN=5 frame=0 R=1 D=0
+[VM LRU] PID=1825 VPN=3 FAULT frame=0 source=new/zero
+[VM LRU] PID=1825 VPN=1 HIT frame=1
+[VM LRU] EVICT PID=1825 VPN=2 frame=2 R=1 D=1
+[VM LRU] PID=1825 VPN=4 FAULT frame=2 source=new/zero
+[VM LRU] EVICT PID=1825 VPN=3 frame=0 R=1 D=0
+[VM LRU] PID=1825 VPN=2 FAULT frame=0 source=swap
+[VM LRU] EVICT PID=1825 VPN=1 frame=1 R=1 D=0
+[VM LRU] PID=1825 VPN=5 FAULT frame=1 source=new/zero
+[CORE 1] t=112 DONE PID=1824 cpu=80
+[CORE 0] t=112 DONE PID=1825 cpu=80
+[command_worker] t=122 PID=1824 BLOCK 30 ms
+[command_worker] t=122 PID=1825 BLOCK 30 ms
+[block_worker] t=152 PID=1824 BLOCK_DONE
+[block_worker] t=152 PID=1825 BLOCK_DONE
+[command_worker] t=152 PID=1824 READY CPU=30 ms
+[command_worker] t=152 PID=1825 READY CPU=30 ms
+[CORE 1] t=152 DISPATCH PID=1824 remaining=30 level=0 quantum=500
+[VM LRU] EVICT PID=1825 VPN=4 frame=2 R=1 D=0
+[VM LRU] PID=1824 VPN=1 FAULT frame=2 source=new/zero
+[VM LRU] EVICT PID=1825 VPN=2 frame=0 R=1 D=0
+[VM LRU] PID=1824 VPN=3 FAULT frame=0 source=new/zero
+[VM LRU] EVICT PID=1825 VPN=5 frame=1 R=1 D=0
+[CORE 0] t=152 DISPATCH PID=1825 remaining=30 level=0 quantum=500
+[VM LRU] PID=1824 VPN=2 FAULT frame=1 source=swap
+[VM LRU] EVICT PID=1824 VPN=1 frame=2 R=1 D=0
+[VM LRU] PID=1825 VPN=1 FAULT frame=2 source=new/zero
+[VM LRU] EVICT PID=1824 VPN=3 frame=0 R=1 D=0
+[VM LRU] PID=1825 VPN=3 FAULT frame=0 source=new/zero
+[VM LRU] EVICT PID=1824 VPN=2 frame=1 R=1 D=0
+[VM LRU] PID=1825 VPN=2 FAULT frame=1 source=swap
+[CORE 1] t=183 DONE PID=1824 cpu=30
+[CORE 0] t=183 DONE PID=1825 cpu=30
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 1824 terminated: freed 0 pframes from RAM, 1 vpages from swap
+LRU stats: accesses=20 faults=18 swap-in=4 swap-out=2 fault-rate=0.900
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=5)
+Process 1825 terminated: freed 3 pframes from RAM, 1 vpages from swap
+LRU stats: accesses=20 faults=18 swap-in=4 swap-out=2 fault-rate=0.900
+[main] signal=15 shutdown
+[core_worker] CORE=0 stopped
+[core_worker] CORE=1 stopped
+[block_worker] stopped
+[command_worker] stopped
+[main] Shutdown complete.

@@ -1,0 +1,9 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/ossim-build
+[ 12%] Building C object CMakeFiles/ossim.dir/ossim.c.o
+[ 25%] Building C object CMakeFiles/application.dir/burst_queue.c.o
+[ 37%] Linking C executable application
+[ 50%] Linking C executable ossim
+[ 62%] Built target application
+[100%] Built target ossim

@@ -1,0 +1,39 @@
+OSSIM: scheduler=FIFO eviction=FIFO cores=1 vpages=16 pframes=3 threshold=1
+[command_worker] started thread=139958135219904
+[main] ready: 3 worker threads; socket=/tmp/scheduler.sock
+[core_worker] CORE=0 started thread=139958118434496
+[block_worker] started thread=139958126827200
+[/mnt/data/SO2026-T3/queue.c:245] [Scheduler] New client connected: fd=4
+[command_worker] t=31 PID=2168 READY CPU=50 ms
+[CORE 0] t=31 DISPATCH PID=2168 remaining=50 level=0 quantum=4294967295
+[VM FIFO] PID=2168 VPN=1 FAULT frame=0 source=new/zero
+[VM FIFO] PID=2168 VPN=2 FAULT frame=1 source=new/zero
+[VM FIFO] PID=2168 VPN=3 FAULT frame=2 source=new/zero
+[VM FIFO] PID=2168 VPN=1 HIT frame=0
+[VM FIFO] EVICT PID=2168 VPN=1 frame=0 R=1 D=0
+[VM FIFO] PID=2168 VPN=4 FAULT frame=0 source=new/zero
+[VM FIFO] PID=2168 VPN=2 HIT frame=1
+[VM FIFO] EVICT PID=2168 VPN=2 frame=1 R=1 D=1
+[VM FIFO] PID=2168 VPN=5 FAULT frame=1 source=new/zero
+[VM FIFO] EVICT PID=2168 VPN=3 frame=2 R=1 D=0
+[VM FIFO] PID=2168 VPN=1 FAULT frame=2 source=new/zero
+[CORE 0] t=153 DONE PID=2168 cpu=50
+[command_worker] t=159 PID=2168 READY CPU=50 ms
+[CORE 0] t=159 DISPATCH PID=2168 remaining=50 level=0 quantum=4294967295
+[VM FIFO] EVICT PID=2168 VPN=4 frame=0 R=1 D=0
+[VM FIFO] PID=2168 VPN=3 FAULT frame=0 source=new/zero
+[VM FIFO] EVICT PID=2168 VPN=5 frame=1 R=1 D=0
+[VM FIFO] PID=2168 VPN=4 FAULT frame=1 source=new/zero
+[VM FIFO] EVICT PID=2168 VPN=1 frame=2 R=1 D=0
+[VM FIFO] PID=2168 VPN=5 FAULT frame=2 source=new/zero
+[VM FIFO] EVICT PID=2168 VPN=3 frame=0 R=1 D=0
+[VM FIFO] PID=2168 VPN=2 FAULT frame=0 source=swap
+[CORE 0] t=210 DONE PID=2168 cpu=50
+[/mnt/data/SO2026-T3/queue.c:266] Connection closed by client (fd=4)
+Process 2168 terminated: freed 3 pframes from RAM, 1 vpages from swap
+FIFO stats: accesses=12 faults=10 swap-in=1 swap-out=1 fault-rate=0.833
+[main] signal=15 shutdown
+[core_worker] CORE=0 stopped
+[block_worker] stopped
+[command_worker] stopped
+[main] Shutdown complete.

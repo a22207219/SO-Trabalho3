@@ -1,0 +1,3 @@
+# Depois do intervalo de reset NRU, escolher uma pagina limpa nao referenciada
+50,1100,0,[-1,2,-3]
+50,0,0,[4,1,5,3]
